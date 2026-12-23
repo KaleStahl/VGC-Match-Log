@@ -41,6 +41,7 @@ class UserInterface:
     global _selectedTeam
     global _pasteFrame
     global _matchFrame
+    global _ux
 
     def __init__(self, ux):
         self._ux = ux
@@ -230,7 +231,6 @@ class UserInterface:
         PokePaste.delete(1.0, tk.END)
         PokePaste.insert(tk.END, teamstr)
         PokePaste.config(state=tk.DISABLED)
-
 
     def generatePaste(self, text,pokemon, nature, tera, ivs,evs, item, moves, ability):
         poke = Pokemon.Pokemon(name = pokemon,
@@ -973,7 +973,6 @@ class UserInterface:
         notes.delete(1.0, tk.END)
         notes.insert(tk.END, match.notes)
         notes.config(state=tk.DISABLED)
-
 
     def checkMatch(self, event):
         """
